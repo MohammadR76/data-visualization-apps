@@ -539,21 +539,21 @@ streamlit run Session_state.py          # State management
 streamlit run Layout.py                 # Page layout
 streamlit run Form.py                   # Forms example
 streamlit run Show_tables.py            # Table display
-streamlit run main-(3).py               # Basic input/output
+streamlit run main.py                   # Basic input/output
 streamlit run Show_Chart.py             # Charts example
 streamlit run Read_Show_csvfile.py      # File upload
 streamlit run Cache_data.py             # Caching example
 
 # TKINTER DESKTOP APPS
 python Tkinter.py                       # SEO analyzer (desktop)
-python Tkinter-(2).py                   # Calculator
+python Tkinter.py                       # Calculator
 
 # BOKEH DASHBOARD (http://localhost:5006)
 bokeh serve main.py                     # Flight analytics
 
 # DASH DASHBOARD (http://localhost:8050)
 python main_.py                         # EPA fuel economy (advanced)
-python main-(2).py                      # EPA fuel economy (simple)
+python main.py                          # EPA fuel economy (simple)
 ```
 
 ### Running on Different Ports
